@@ -1,0 +1,4 @@
+interface:
+  display_name: "口播稿转音频生成提示词"
+  short_description: "保留真人说话节奏，逐句标注语气、重音及英文数字读法，交付 Markdown"
+  default_prompt: "用 $script-to-voice-prompt 把这期脚本转成可直接粘贴的口播音频生成提示词，沿用我选的参考音色。"
